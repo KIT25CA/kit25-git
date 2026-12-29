@@ -52,3 +52,39 @@ Ligatuur ühendab mitu järjestikust märki visuaalselt üheks sümboliks. Näit
 ### Terminali kuvatõmmis
 
 ![Kohandatud terminal](terminal.png)
+
+## Ökosüsteem
+
+### GitHub CLI
+
+Kasutasin GitHub CLI tööriista oma repositooriumi haldamiseks käsurealt. Lõin issue, uue haru ja commit'i ning Pull Request'i filmide nimekirja täiendamiseks.
+
+- [Issue #1](https://github.com/KIT25CA/kit25-git/issues/1)
+- [Pull Request #2](https://github.com/KIT25CA/kit25-git/pull/2)
+
+### GitHubi alternatiivid
+
+| Platvorm | Kirjeldus | Self-hosted |
+|---|---|---|
+| GitLab | DevOps-platvorm, mis sisaldab Giti, CI/CD ja turvalisuse tööriistu. | Jah |
+| Gitea | Kerge ja avatud lähtekoodiga Giti platvorm, mis vajab vähe serveriressursse. | Jah |
+| Codeberg | Mittetulunduslik Giti majutusteenus, mis põhineb Forgejo tarkvaral. | Codebergi ennast mitte, kuid Forgejo tarkvara saab ise paigaldada. |
+| Bitbucket | Atlassiani Giti platvorm, mis integreerub hästi Jira ja teiste Atlassiani tööriistadega. | Jah, Bitbucket Data Center |
+
+GitLab erineb GitHubist selle poolest, et pakub terviklikku DevOps-keskkonda koos integreeritud CI/CD tööriistadega. Gitea on aga lihtsam ja väiksema ressursivajadusega lahendus, mida saab paigaldada oma serverisse.
+
+Ettevõte võib eelistada self-hosted lahendust, sest see annab suurema kontrolli andmete, kasutajaõiguste ja turvalisuse üle. Samuti võimaldab see hoida konfidentsiaalseid andmeid ettevõtte sisevõrgus. Sellise lahenduse puhul vastutab ettevõte ise serveri hoolduse, uuendamise ja varundamise eest.
+
+**Kasutatud allikad:**
+
+- [GitLab](https://about.gitlab.com/)
+- [Gitea](https://about.gitea.com/)
+- [Codeberg](https://codeberg.org/)
+- [Bitbucket](https://bitbucket.org/)
+- [Git Hosting](https://git-scm.com/tools/hosting)
+
+### Graafiline Giti klient
+
+Proovisin Visual Studio Code'i Source Control paneeli ja selle Graph vaadet. Graafilises vaates sain jälgida commit'ide ajalugu, harude lahknemist ja ühendamist ning Pull Request'i ühendamist.
+
+Minu arvates on graafiline klient Giti ajaloo ja failimuudatuste vaatamiseks mugavam kui käsurida, sest annab parema visuaalse ülevaate. Käsurida võimaldab aga Giti toiminguid täpsemalt juhtida.

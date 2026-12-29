@@ -88,3 +88,51 @@ Ettevõte võib eelistada self-hosted lahendust, sest see annab suurema kontroll
 Proovisin Visual Studio Code'i Source Control paneeli ja selle Graph vaadet. Graafilises vaates sain jälgida commit'ide ajalugu, harude lahknemist ja ühendamist ning Pull Request'i ühendamist.
 
 Minu arvates on graafiline klient Giti ajaloo ja failimuudatuste vaatamiseks mugavam kui käsurida, sest annab parema visuaalse ülevaate. Käsurida võimaldab aga Giti toiminguid täpsemalt juhtida.
+
+## Docker
+
+Docker Desktop oli minu arvutis juba paigaldatud. Kontrollisin WSL-i seadistust ning veendusin, et kasutusel on WSL 2. Uuendasin Docker Desktopi, kontrollisin Dockeri versiooni ning käivitasin testkonteineri.
+
+### Dockeri versiooni kontrollimine
+
+Käsk: `docker --version`
+
+```text
+Docker version 29.10.2, build 57d3ebd
+```
+
+### Testkonteineri käivitamine
+
+Käsk: `docker run hello-world`
+
+```text
+Unable to find image 'hello-world:latest' locally
+latest: Pulling from library/hello-world
+4f55086f7dd0: Pull complete
+d5e71e642bf5: Download complete
+Digest: sha256:8c1bdbe92e92a6c632bd8ece95b3547a40c7607df1e44fd91f649a030a4abdd1
+Status: Downloaded newer image for hello-world:latest
+
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+
+To generate this message, Docker took the following steps:
+ 1. The Docker client contacted the Docker daemon.
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
+    (amd64)
+ 3. The Docker daemon created a new container from that image which runs the
+    executable that produces the output you are currently reading.
+ 4. The Docker daemon streamed that output to the Docker client, which sent it
+    to your terminal.
+
+To try something more ambitious, you can run an Ubuntu container with:
+ $ docker run -it ubuntu bash
+
+Share images, automate workflows, and more with a free Docker ID:
+ https://hub.docker.com/
+
+For more examples and ideas, visit:
+ https://docs.docker.com/get-started/
+```
+
+Test õnnestus. Docker laadis Docker Hubist alla hello-world konteineripildi, lõi selle põhjal konteineri ning käivitas selle edukalt. Docker on valmis järgnevateks praktilisteks ülesanneteks.

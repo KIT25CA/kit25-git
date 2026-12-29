@@ -3,3 +3,5 @@
 - Inception
 - The Matrix
 - Gladiator
+- Avatar
+- Titanic

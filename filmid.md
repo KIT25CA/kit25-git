@@ -1,4 +1,4 @@
-# Minu parimad lemmikfilmid
+# Soovitatud filmid
 - Interstellar
 - Inception
 - The Matrix
